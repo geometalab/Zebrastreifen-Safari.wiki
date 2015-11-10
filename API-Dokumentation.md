@@ -119,7 +119,7 @@
     </tr>
 </table>
 
-<h4>/zebra/api/v1/liechart</h4>
+<h4>/zebra/api/v1/linechart</h4>
 <table>
     <tr>
         <td>Path:</td>

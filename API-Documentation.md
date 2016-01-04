@@ -1,9 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title></title>
-    </head>
+<html>
     <body>
         <h4>/zebra/api/v1/crosswalks</h4>
         <table>
@@ -146,7 +141,6 @@
                 <td><a href="http://sifsv-80047.hsr.ch/zebra/api/v1/crosswalks/bounds=645653.0466009867,5737186.598945498,1179986.6024087,6090234.492705669&maxamount=1" target="_blank">/zebra/api/v1/crosswalks/bounds=645653.0466009867,5737186.598945498,1179986.6024087,6090234.492705669&maxamount=1</a></td>
             </tr>
         </table>
-
         <h4>/zebra/api/v1/crosswalk</h4>
         <table>
             <tr>
@@ -277,7 +271,6 @@
                 <td><a href="http://sifsv-80047.hsr.ch/zebra/api/v1/crosswalk/2777070509" target="_blank">/zebra/api/v1/crosswalk/2777070509</a> </td>
             </tr>
         </table>
-
         <h4>/zebra/api/v1/crossingbarchart</h4>
         <table>
             <tr>
@@ -323,7 +316,6 @@
                 <td><a href="http://sifsv-80047.hsr.ch/zebra/api/v1/crossingbarchart" target="_blank">/zebra/api/v1/crossingbarchart</a> </td>
             </tr>
         </table>
-
         <h4>/zebra/api/v1/crossinglinechart</h4>
         <table>
             <tr>
@@ -369,7 +361,6 @@
                 <td><a href="http://sifsv-80047.hsr.ch/zebra/api/v1/crossinglinechart" target="_blank">/zebra/api/v1/crossinglinechart</a> </td>
             </tr>
         </table>
-
         <h4>/zebra/api/v1/ratingbarchart</h4>
         <table>
             <tr>
@@ -415,7 +406,6 @@
                 <td><a href="http://sifsv-80047.hsr.ch/zebra/api/v1/ratingbarchart" target="_blank">/zebra/api/v1/ratingbarchart</a> </td>
             </tr>
         </table>
-
         <h4>/zebra/api/v1/ratinglinechart</h4>
         <table>
             <tr>

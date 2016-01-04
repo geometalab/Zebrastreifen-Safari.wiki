@@ -1,4 +1,8 @@
 <html>
+    <head>
+        <meta charset="UTF-8">
+        <title></title>
+    </head>
     <body>
         <h4>/zebra/api/v1/crosswalks</h4>
         <table>
@@ -301,7 +305,7 @@
                         <tr>
                             <td>&nbsp;&nbsp;&nbsp;&nbsp;week:</td>
                             <td>STRING</td>
-                            <td>Shows the last date of the week (YYYY-MM-DD).</td>
+                            <td>Shows the last date of the week (DD.MM.YYYY).</td>
                         </tr>
                         <tr>
                             <td>&nbsp;&nbsp;&nbsp;&nbsp;amount:</td>
@@ -346,7 +350,7 @@
                         <tr>
                             <td>&nbsp;&nbsp;&nbsp;&nbsp;week:</td>
                             <td>STRING</td>
-                            <td>Shows the last date of the week (YYYY-MM-DD).</td>
+                            <td>Shows the last date of the week (DD.MM.YYYY).</td>
                         </tr>
                         <tr>
                             <td>&nbsp;&nbsp;&nbsp;&nbsp;amount:</td>
@@ -391,7 +395,7 @@
                         <tr>
                             <td>&nbsp;&nbsp;&nbsp;&nbsp;week:</td>
                             <td>STRING</td>
-                            <td>Shows the last date of the week (YYYY-MM-DD).</td>
+                            <td>Shows the last date of the week (DD.MM.YYYY).</td>
                         </tr>
                         <tr>
                             <td>&nbsp;&nbsp;&nbsp;&nbsp;amount:</td>
@@ -436,7 +440,7 @@
                         <tr>
                             <td>&nbsp;&nbsp;&nbsp;&nbsp;week:</td>
                             <td>STRING</td>
-                            <td>Shows the last date of the week (YYYY-MM-DD).</td>
+                            <td>Shows the last date of the week (DD.MM.YYYY).</td>
                         </tr>
                         <tr>
                             <td>&nbsp;&nbsp;&nbsp;&nbsp;amount:</td>

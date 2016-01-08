@@ -267,6 +267,11 @@
                             <td>STRING</td>
                             <td>Timestamp of when the zebracrossing has been rated.</td>
                         </tr>
+                        <tr>
+                            <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;coordinates:</td>
+                            <td>ARRAY OF INT</td>
+                            <td>List of the coordinates.</td>
+                        </tr>
                     </table>
                 </td>
             </tr>
